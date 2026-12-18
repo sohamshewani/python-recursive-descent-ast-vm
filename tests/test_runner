@@ -1,0 +1,8 @@
+import unittest
+
+from my_program.main import run_program
+
+class TestMain(unittest.TestCase):
+    def test_program(self):
+        result = run_program()
+        self.assertEqual(result, 'Expected output')

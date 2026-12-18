@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "python-recursive-descent-ast-vm"
+version = "0.1.0"
+description = "A Python implementation of a recursive descent AST VM"
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "~=3.8"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+dependencies = ["py"]
